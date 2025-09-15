@@ -4,6 +4,6 @@ $("#guess_number").click(function() {
     if (number == numberToGuess) {
         alert("Правильно! Гарна інтуїція")
     } else {
-        alert(Не вгадав! Було загадано число ${numberToGuess})
+        alert(`Не вгадав! Було загадано число ${numberToGuess}`)
     }
 });
